@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Dussehra!</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #f9c846, #f76b1c);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      color: white;
+      padding: 50px;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 0.2em;
+      text-shadow: 2px 2px 5px #000;
+    }
+
+    p {
+      font-size: 1.5em;
+      max-width: 700px;
+      margin: 0 auto 30px auto;
+      line-height: 1.6;
+    }
+
+    img {
+      width: 300px;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+
+    .footer {
+      margin-top: 60px;
+      font-size: 1em;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Happy Dussehra! 🏹</h1>
+  <p>
+    May this Dussehra bring light to your life, destroy all evil, and fill your days with happiness, prosperity, and success.
+    Let the triumph of good over evil inspire you always.
+  </p>
+  <p>Wishing you and your family a joyful and blessed Dussehra!</p>
+
+  <img src="https://i.imgur.com/7B0zH0K.png" alt="Dussehra Celebration Image">
+
+  <div class="footer">With best wishes, <br>Bharatheeyudu</div>
+</body>
+</html>
